@@ -17,6 +17,7 @@ if (string.IsNullOrWhiteSpace(connectionString))
 builder.Services.AddDbContext<QtkdDbContext>(options => options.UseNpgsql(connectionString));
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 builder.Services.AddScoped<IContractService, ContractService>();
+builder.Services.AddScoped<IPricingService, PricingService>();
 builder.Services.AddScoped<DevelopmentSeeder>();
 builder.Services.AddControllers().AddJsonOptions(options =>
     options.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter(allowIntegerValues: false)));
