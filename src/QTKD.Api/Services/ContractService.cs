@@ -123,13 +123,27 @@ public sealed class ContractService(QtkdDbContext db) : IContractService
         }
 
         // CTR-01: Chỉ cho sửa hợp đồng ở Draft hoặc RevisionRequested
-        if (contract.Status is not (ContractStatus.Draft or ContractStatus.RevisionRequested))
+        if (!ContractRules.CanEdit(contract.Status))
         {
             return ServiceResult<ContractDetailDto>.Fail(
                 StatusCodes.Status409Conflict,
                 "Không được phép chỉnh sửa hợp đồng (CTR-01)",
                 $"Hợp đồng đang ở trạng thái '{contract.Status}', chỉ được sửa khi ở 'Draft' hoặc 'RevisionRequested'.",
                 "CTR_01_INVALID_STATUS");
+        }
+
+        // CTR-03: Không cho chuyển thẳng Draft sang Approved (hoặc chuyển trạng thái không hợp lệ qua PUT)
+        if (request.Status.HasValue && request.Status.Value != contract.Status)
+        {
+            if (!ContractRules.CanTransition(contract.Status, request.Status.Value) ||
+                request.Status.Value == ContractStatus.PendingApproval)
+            {
+                return ServiceResult<ContractDetailDto>.Fail(
+                    StatusCodes.Status409Conflict,
+                    "Không được phép chuyển trạng thái trực tiếp (CTR-03)",
+                    $"Không thể chuyển hợp đồng từ '{contract.Status}' sang '{request.Status.Value}' qua thao tác cập nhật. Để gửi trình duyệt, hãy dùng POST /api/contracts/{{id}}/submit.",
+                    "CTR_03_INVALID_TRANSITION");
+            }
         }
 
         if (request.StartDate.HasValue && request.EndDate.HasValue && request.StartDate.Value > request.EndDate.Value)
@@ -173,6 +187,7 @@ public sealed class ContractService(QtkdDbContext db) : IContractService
     public async Task<ServiceResult<SubmitContractResponse>> SubmitContractAsync(Guid id, CancellationToken cancellationToken)
     {
         var contract = await db.Contracts
+            .AsNoTracking()
             .Include(x => x.Customer)
             .Include(x => x.Attachments)
             .FirstOrDefaultAsync(x => x.Id == id, cancellationToken);
@@ -199,7 +214,7 @@ public sealed class ContractService(QtkdDbContext db) : IContractService
         }
 
         // CTR-03: Chỉ chuyển từ Draft sang PendingApproval (không chuyển thẳng Draft -> Approved)
-        if (contract.Status != ContractStatus.Draft)
+        if (!ContractRules.CanTransition(contract.Status, ContractStatus.PendingApproval))
         {
             return ServiceResult<SubmitContractResponse>.Fail(
                 StatusCodes.Status409Conflict,
@@ -209,27 +224,7 @@ public sealed class ContractService(QtkdDbContext db) : IContractService
         }
 
         // CTR-02: Kiểm tra Customer hợp lệ, ngày hiệu lực và nội dung/tệp bắt buộc
-        var errors = new List<string>();
-        if (contract.Customer.Status != CustomerStatus.Active)
-        {
-            errors.Add("Khách hàng không ở trạng thái Active.");
-        }
-
-        if (!contract.StartDate.HasValue || !contract.EndDate.HasValue || contract.StartDate.Value > contract.EndDate.Value)
-        {
-            errors.Add("Ngày hiệu lực (StartDate, EndDate) phải đầy đủ và StartDate <= EndDate.");
-        }
-
-        if (string.IsNullOrWhiteSpace(contract.ServiceTerms))
-        {
-            errors.Add("Thiếu nội dung điều khoản dịch vụ (ServiceTerms).");
-        }
-
-        if (contract.Attachments.Count == 0)
-        {
-            errors.Add("Thiếu tệp đính kèm bắt buộc (ContractAttachment).");
-        }
-
+        var errors = ContractRules.ValidateForSubmit(contract);
         if (errors.Count > 0)
         {
             return ServiceResult<SubmitContractResponse>.Fail(
@@ -239,15 +234,43 @@ public sealed class ContractService(QtkdDbContext db) : IContractService
                 "CTR_02_VALIDATION_FAILED");
         }
 
-        var previousStatus = contract.Status;
-        contract.Status = ContractStatus.PendingApproval;
-        await db.SaveChangesAsync(cancellationToken);
+        // Cập nhật nguyên tử có điều kiện Status == Draft để chống race condition khi submit đồng thời
+        var updatedRows = await db.Contracts
+            .Where(x => x.Id == id && x.Status == ContractStatus.Draft)
+            .ExecuteUpdateAsync(
+                setters => setters.SetProperty(x => x.Status, ContractStatus.PendingApproval),
+                cancellationToken);
+
+        if (updatedRows == 0)
+        {
+            var currentStatus = await db.Contracts.AsNoTracking()
+                .Where(x => x.Id == id)
+                .Select(x => (ContractStatus?)x.Status)
+                .SingleOrDefaultAsync(cancellationToken);
+
+            if (currentStatus == ContractStatus.PendingApproval)
+            {
+                return ServiceResult<SubmitContractResponse>.Ok(new SubmitContractResponse(
+                    contract.Id,
+                    contract.ContractNo,
+                    ContractStatus.PendingApproval,
+                    ContractStatus.PendingApproval,
+                    AlreadySubmitted: true,
+                    Message: "Hợp đồng đã được gửi trình duyệt trước đó (PendingApproval); không tạo thêm lần xử lý trùng."));
+            }
+
+            return ServiceResult<SubmitContractResponse>.Fail(
+                StatusCodes.Status409Conflict,
+                "Trạng thái hợp đồng không hợp lệ để gửi trình duyệt (CTR-03)",
+                $"Hợp đồng đang ở trạng thái '{currentStatus?.ToString() ?? "Unknown"}', chỉ hợp đồng 'Draft' mới được gửi trình duyệt.",
+                "CTR_03_INVALID_TRANSITION");
+        }
 
         return ServiceResult<SubmitContractResponse>.Ok(new SubmitContractResponse(
             contract.Id,
             contract.ContractNo,
-            previousStatus,
-            contract.Status,
+            ContractStatus.Draft,
+            ContractStatus.PendingApproval,
             AlreadySubmitted: false,
             Message: "Gửi hợp đồng trình duyệt thành công."));
     }

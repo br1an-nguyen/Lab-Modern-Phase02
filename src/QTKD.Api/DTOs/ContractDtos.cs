@@ -29,7 +29,8 @@ public sealed record UpdateContractRequest(
     decimal? Value,
     string? PaymentTerms,
     string? ServiceTerms,
-    IReadOnlyList<CreateAttachmentRequest>? Attachments);
+    IReadOnlyList<CreateAttachmentRequest>? Attachments,
+    ContractStatus? Status = null);
 
 public sealed record SubmitContractResponse(
     Guid ContractId,

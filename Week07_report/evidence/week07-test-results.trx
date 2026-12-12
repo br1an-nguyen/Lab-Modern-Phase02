@@ -1,0 +1,909 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="6ab43ad6-867e-44f7-9a81-4d8a1444e837" name="nguye@BRIAN 2026-12-10 09:42:31" runUser="BRIAN\nguye" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T09:42:31.2205989+07:00" queuing="2026-12-10T09:42:31.2205993+07:00" start="2026-12-10T09:42:30.5073338+07:00" finish="2026-12-10T09:42:33.7456338+07:00" />
+  <TestSettings name="default" id="f6d4545d-fb21-4688-842f-f02eaeb6e4de">
+    <Deployment runDeploymentRoot="nguye_BRIAN_2026-12-10_09_42_31" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="4e06c528-52f5-4f52-9b9d-defc1b6f4eb6" testId="b27bbf5c-9652-12d6-75ac-e2c7097a83ca" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=qtkd_test_other;&quot;···)" computerName="BRIAN" duration="00:00:00.0000366" startTime="2026-12-10T09:42:31.1986191+07:00" endTime="2026-12-10T09:42:31.1986446+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e06c528-52f5-4f52-9b9d-defc1b6f4eb6" />
+    <UnitTestResult executionId="035675a1-c4d8-49b5-a010-d65c15aa4b43" testId="d58c6b34-fa9c-1bdb-1828-cc82b767fc2d" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC08_SubmitContractTwice_IsIdempotent_AndCreatesNoDuplicateState" computerName="BRIAN" duration="00:00:00.0323757" startTime="2026-12-10T09:42:33.4374309+07:00" endTime="2026-12-10T09:42:33.4955618+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="035675a1-c4d8-49b5-a010-d65c15aa4b43" />
+    <UnitTestResult executionId="f3e6f47a-632e-46fd-8911-f4c5b1c36b3a" testId="fa72385e-571e-9110-b5a9-62894137fcde" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsMissingConnectionString(connectionString: &quot;&quot;)" computerName="BRIAN" duration="00:00:00.0005025" startTime="2026-12-10T09:42:31.1987794+07:00" endTime="2026-12-10T09:42:31.1988057+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f3e6f47a-632e-46fd-8911-f4c5b1c36b3a" />
+    <UnitTestResult executionId="f7bdc781-dfae-4731-be66-b49c34e083e6" testId="21a6aad7-501e-297f-36b2-50dd24fbfe6d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsNoErrors_WhenAllConditionsAreValid" computerName="BRIAN" duration="00:00:00.0012615" startTime="2026-12-10T09:42:31.2008376+07:00" endTime="2026-12-10T09:42:31.2017405+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f7bdc781-dfae-4731-be66-b49c34e083e6" />
+    <UnitTestResult executionId="5f23a785-5280-4ba2-add5-f3d1a2bffb2f" testId="c23e9d5f-560e-ae49-7138-57a5ae3dd609" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsMissingConnectionString(connectionString: null)" computerName="BRIAN" duration="00:00:00.0001839" startTime="2026-12-10T09:42:31.1988665+07:00" endTime="2026-12-10T09:42:31.1990149+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f23a785-5280-4ba2-add5-f3d1a2bffb2f" />
+    <UnitTestResult executionId="174880e7-78d1-4121-a64d-9d9848693e11" testId="dd145ca7-867a-1597-6497-bcb66d74bd06" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsError_WhenServiceTermsOrAttachmentsMissing" computerName="BRIAN" duration="00:00:00.0024283" startTime="2026-12-10T09:42:31.2020733+07:00" endTime="2026-12-10T09:42:31.2027804+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="174880e7-78d1-4121-a64d-9d9848693e11" />
+    <UnitTestResult executionId="68e38d1b-1285-4b23-961f-89a7ffc0ddea" testId="5f3a6ff8-cf4e-6354-54a9-274d8ca6d9eb" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsError_WhenDatesAreInvalidOrMissing" computerName="BRIAN" duration="00:00:00.0038779" startTime="2026-12-10T09:42:31.1676302+07:00" endTime="2026-12-10T09:42:31.1988943+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="68e38d1b-1285-4b23-961f-89a7ffc0ddea" />
+    <UnitTestResult executionId="ead5667f-a115-4154-a8c5-a0e309803d8e" testId="a027a5a6-34e8-98f3-5491-e01a0f24eaa2" testName="QTKD.Tests.Unit.ContractRulesTests.CTR03_CanTransition_AllowsDraftToPendingApproval" computerName="BRIAN" duration="00:00:00.0002314" startTime="2026-12-10T09:42:31.2006225+07:00" endTime="2026-12-10T09:42:31.2006937+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ead5667f-a115-4154-a8c5-a0e309803d8e" />
+    <UnitTestResult executionId="34c9b229-0338-4a5a-a611-ea96466df05a" testId="9e692a39-7065-56f6-8f44-abfa12ee8022" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: PendingApproval)" computerName="BRIAN" duration="00:00:00.0030253" startTime="2026-12-10T09:42:31.1446080+07:00" endTime="2026-12-10T09:42:31.1548482+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="34c9b229-0338-4a5a-a611-ea96466df05a" />
+    <UnitTestResult executionId="39d4f28b-e832-422f-8557-8adc008e1807" testId="beda4ed1-b2fd-5973-1b91-7cb3d144cd1d" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC05_SubmitContractMissingCtr02Conditions_Returns400_AndRemainsDraft" computerName="BRIAN" duration="00:00:00.0193205" startTime="2026-12-10T09:42:33.5510273+07:00" endTime="2026-12-10T09:42:33.5925103+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="39d4f28b-e832-422f-8557-8adc008e1807" />
+    <UnitTestResult executionId="a433dace-d720-477a-bb7e-14e65cbd2404" testId="10dac074-6702-5b36-3be4-d9b6b92695f4" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC06_SubmitValidContract_Returns200_AndTransitionsToPendingApproval" computerName="BRIAN" duration="00:00:00.5543782" startTime="2026-12-10T09:42:32.6936420+07:00" endTime="2026-12-10T09:42:33.2747069+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a433dace-d720-477a-bb7e-14e65cbd2404" />
+    <UnitTestResult executionId="78f0b525-9811-4622-8e4d-a0739280e635" testId="b69fcef7-3600-ff6a-4d7d-f5c2e836ecd9" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC03_UpdateDraftContract_Returns200_AndUpdatesDatabase" computerName="BRIAN" duration="00:00:00.0420490" startTime="2026-12-10T09:42:33.3700890+07:00" endTime="2026-12-10T09:42:33.4372405+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="78f0b525-9811-4622-8e4d-a0739280e635" />
+    <UnitTestResult executionId="5e19c3c9-ea10-47de-bec0-ee618f0f320b" testId="49025bff-b864-ed61-8893-8f0f0a3fc681" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC01_CreateValidCustomer_Returns201_AndPersistsInDatabase" computerName="BRIAN" duration="00:00:00.0144426" startTime="2026-12-10T09:42:33.6430361+07:00" endTime="2026-12-10T09:42:33.6799950+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5e19c3c9-ea10-47de-bec0-ee618f0f320b" />
+    <UnitTestResult executionId="7c4e02b9-b4b5-4fa1-ab6b-dab0163a4186" testId="00df3156-b254-479d-d7c2-7280dd10c01c" testName="QTKD.Tests.Unit.ContractRulesTests.CTR03_CanTransition_RejectsDraftDirectlyToApproved" computerName="BRIAN" duration="00:00:00.0000920" startTime="2026-12-10T09:42:31.2019883+07:00" endTime="2026-12-10T09:42:31.2020101+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7c4e02b9-b4b5-4fa1-ab6b-dab0163a4186" />
+    <UnitTestResult executionId="ab6e38f1-b338-48cf-87e4-0e0cc770638a" testId="06d94b86-525c-734f-b491-617e7cda8e6c" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=qtkd_dev;Usernam&quot;···)" computerName="BRIAN" duration="00:00:00.0000665" startTime="2026-12-10T09:42:31.1986836+07:00" endTime="2026-12-10T09:42:31.1987058+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ab6e38f1-b338-48cf-87e4-0e0cc770638a" />
+    <UnitTestResult executionId="9700de02-4035-4c5f-9a37-9862976a66b4" testId="6b92c1b4-c2b1-6364-f1bd-a9599ff3f08a" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Approved)" computerName="BRIAN" duration="00:00:00.0000025" startTime="2026-12-10T09:42:31.1659875+07:00" endTime="2026-12-10T09:42:31.1660378+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9700de02-4035-4c5f-9a37-9862976a66b4" />
+    <UnitTestResult executionId="85bcbfdf-4573-4db6-871f-e1db747997e9" testId="383d8374-605a-0a41-80f0-651a16ff7591" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC08_ConcurrentSubmitRequests_OnlyOneTransitions_AndSecondReturnsAlreadySubmitted" computerName="BRIAN" duration="00:00:00.0698660" startTime="2026-12-10T09:42:33.2748454+07:00" endTime="2026-12-10T09:42:33.3699662+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85bcbfdf-4573-4db6-871f-e1db747997e9" />
+    <UnitTestResult executionId="e4db67b1-da54-4abd-bc87-0d4a229bd351" testId="4815faf6-426e-7d61-7e55-0592e733142e" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsMissingConnectionString(connectionString: &quot;   &quot;)" computerName="BRIAN" duration="00:00:00.0000225" startTime="2026-12-10T09:42:31.1990627+07:00" endTime="2026-12-10T09:42:31.1990849+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e4db67b1-da54-4abd-bc87-0d4a229bd351" />
+    <UnitTestResult executionId="a225d2bc-60ac-4ffb-86be-cc196d6af5f4" testId="f3b2ea2d-ddad-f195-d05f-fa5a1eb4fb38" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsTrue_ForDraftAndRevisionRequested(status: RevisionRequested)" computerName="BRIAN" duration="00:00:00.0000569" startTime="2026-12-10T09:42:31.2018500+07:00" endTime="2026-12-10T09:42:31.2018768+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a225d2bc-60ac-4ffb-86be-cc196d6af5f4" />
+    <UnitTestResult executionId="7f13d5d1-7c33-47e3-9c97-8b2bfd8249da" testId="63a2963b-5e25-80a5-2af0-9e68db5daa61" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Active)" computerName="BRIAN" duration="00:00:00.0000011" startTime="2026-12-10T09:42:31.1663101+07:00" endTime="2026-12-10T09:42:31.1663783+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f13d5d1-7c33-47e3-9c97-8b2bfd8249da" />
+    <UnitTestResult executionId="47401c3d-a74d-4176-ae1f-72a65e029a9d" testId="23dd6bde-3390-ae65-4352-7cc5b86c915a" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC02_CreateCustomerMissingRequiredFields_Returns400_AndDoesNotPersist" computerName="BRIAN" duration="00:00:00.2916977" startTime="2026-12-10T09:42:32.2810366+07:00" endTime="2026-12-10T09:42:32.6927133+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47401c3d-a74d-4176-ae1f-72a65e029a9d" />
+    <UnitTestResult executionId="6fed679c-114b-4270-92bc-6f08f6c47621" testId="c28863f2-c0fb-66f0-48a4-4cb0bd4b60c4" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Rejected)" computerName="BRIAN" duration="00:00:00.0000013" startTime="2026-12-10T09:42:31.1661808+07:00" endTime="2026-12-10T09:42:31.1662234+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6fed679c-114b-4270-92bc-6f08f6c47621" />
+    <UnitTestResult executionId="cd710cdc-5036-4926-bef6-595de37fe9ea" testId="4e527d07-a67e-6b73-c88c-b4e99b68456c" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Expired)" computerName="BRIAN" duration="00:00:00.0001811" startTime="2026-12-10T09:42:31.1652624+07:00" endTime="2026-12-10T09:42:31.1653248+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cd710cdc-5036-4926-bef6-595de37fe9ea" />
+    <UnitTestResult executionId="d406afe5-4c14-47c6-8b30-34c896db3700" testId="7f1c47f7-2e88-60ae-5ce8-5a23bfecffaa" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC04_UpdatePendingApprovalContract_Returns409_AndPreservesDatabase" computerName="BRIAN" duration="00:00:00.0302978" startTime="2026-12-10T09:42:33.4957380+07:00" endTime="2026-12-10T09:42:33.5508861+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d406afe5-4c14-47c6-8b30-34c896db3700" />
+    <UnitTestResult executionId="e8b5fb82-988f-4c6e-bcd1-87f0c2f3b97c" testId="90d4c052-5208-0ea5-f2c2-654e4b05d1d8" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=latest;Username=&quot;···)" computerName="BRIAN" duration="00:00:00.0001577" startTime="2026-12-10T09:42:31.1936836+07:00" endTime="2026-12-10T09:42:31.1985214+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e8b5fb82-988f-4c6e-bcd1-87f0c2f3b97c" />
+    <UnitTestResult executionId="3ed82737-5607-4cf5-8aab-f986d96dbf55" testId="202d836f-73eb-27f1-f133-10841b124aea" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Cancelled)" computerName="BRIAN" duration="00:00:00.0000061" startTime="2026-12-10T09:42:31.1658578+07:00" endTime="2026-12-10T09:42:31.1659044+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ed82737-5607-4cf5-8aab-f986d96dbf55" />
+    <UnitTestResult executionId="7fd26394-e64b-4246-bf49-0946d5fc4f2d" testId="c6e0f710-dde6-2aee-e615-0827bbc1b1f6" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_AcceptsExactQtkdTestDatabase" computerName="BRIAN" duration="00:00:00.0089833" startTime="2026-12-10T09:42:31.1460647+07:00" endTime="2026-12-10T09:42:31.1676919+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7fd26394-e64b-4246-bf49-0946d5fc4f2d" />
+    <UnitTestResult executionId="9d6575db-205f-44cc-bae8-7b8b2b98ba4c" testId="d6ebf919-1b89-c38f-ddcb-5fb78c4bd07b" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsError_WhenCustomerIsInactive" computerName="BRIAN" duration="00:00:00.0003359" startTime="2026-12-10T09:42:31.1989810+07:00" endTime="2026-12-10T09:42:31.1991172+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9d6575db-205f-44cc-bae8-7b8b2b98ba4c" />
+    <UnitTestResult executionId="1a3be4c6-07eb-400d-9d91-2dee282d30f3" testId="de3f282a-45c0-6ea1-c32f-a2bd4dd6b341" testName="QTKD.Tests.Unit.ContractRulesTests.CTR03_CanTransition_RejectsApprovedToPendingApproval" computerName="BRIAN" duration="00:00:00.0001256" startTime="2026-12-10T09:42:31.1674211+07:00" endTime="2026-12-10T09:42:31.1674698+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1a3be4c6-07eb-400d-9d91-2dee282d30f3" />
+    <UnitTestResult executionId="784eef3c-7f80-48c1-a9de-a30a427642a2" testId="7833bfe5-4ae6-8609-6f86-b309fdfba5c1" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsTrue_ForDraftAndRevisionRequested(status: Draft)" computerName="BRIAN" duration="00:00:00.0001574" startTime="2026-12-10T09:42:31.2019152+07:00" endTime="2026-12-10T09:42:31.2019375+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="784eef3c-7f80-48c1-a9de-a30a427642a2" />
+    <UnitTestResult executionId="ebfdcf2d-8cac-4033-a06f-aa9eed346f2e" testId="bbb1dbba-b46b-ba25-bf96-457d33642550" testName="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC07_AttemptDraftDirectlyToApproved_Returns409_AndRemainsDraft" computerName="BRIAN" duration="00:00:00.0248091" startTime="2026-12-10T09:42:33.5926539+07:00" endTime="2026-12-10T09:42:33.6429249+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ebfdcf2d-8cac-4033-a06f-aa9eed346f2e" />
+    <UnitTestResult executionId="d8155e1f-9b43-4707-9322-5cfe3fbe6005" testId="21836987-b403-2b3d-7ab8-74788e5eb7fa" testName="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=contest;Username&quot;···)" computerName="BRIAN" duration="00:00:00.0005634" startTime="2026-12-10T09:42:31.1933339+07:00" endTime="2026-12-10T09:42:31.1933947+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8155e1f-9b43-4707-9322-5cfe3fbe6005" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=contest;Username&quot;···)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="21836987-b403-2b3d-7ab8-74788e5eb7fa">
+      <Execution id="d8155e1f-9b43-4707-9322-5cfe3fbe6005" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsNonExactTestDatabaseNames" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC08_SubmitContractTwice_IsIdempotent_AndCreatesNoDuplicateState" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d58c6b34-fa9c-1bdb-1828-cc82b767fc2d">
+      <Execution id="035675a1-c4d8-49b5-a010-d65c15aa4b43" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC08_SubmitContractTwice_IsIdempotent_AndCreatesNoDuplicateState" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC08_ConcurrentSubmitRequests_OnlyOneTransitions_AndSecondReturnsAlreadySubmitted" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="383d8374-605a-0a41-80f0-651a16ff7591">
+      <Execution id="85bcbfdf-4573-4db6-871f-e1db747997e9" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC08_ConcurrentSubmitRequests_OnlyOneTransitions_AndSecondReturnsAlreadySubmitted" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsMissingConnectionString(connectionString: &quot;   &quot;)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="4815faf6-426e-7d61-7e55-0592e733142e">
+      <Execution id="e4db67b1-da54-4abd-bc87-0d4a229bd351" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsMissingConnectionString" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Active)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="63a2963b-5e25-80a5-2af0-9e68db5daa61">
+      <Execution id="7f13d5d1-7c33-47e3-9c97-8b2bfd8249da" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsFalse_ForLockedStatuses" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsTrue_ForDraftAndRevisionRequested(status: Draft)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="7833bfe5-4ae6-8609-6f86-b309fdfba5c1">
+      <Execution id="784eef3c-7f80-48c1-a9de-a30a427642a2" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsTrue_ForDraftAndRevisionRequested" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_AcceptsExactQtkdTestDatabase" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="c6e0f710-dde6-2aee-e615-0827bbc1b1f6">
+      <Execution id="7fd26394-e64b-4246-bf49-0946d5fc4f2d" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_AcceptsExactQtkdTestDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC06_SubmitValidContract_Returns200_AndTransitionsToPendingApproval" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="10dac074-6702-5b36-3be4-d9b6b92695f4">
+      <Execution id="a433dace-d720-477a-bb7e-14e65cbd2404" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC06_SubmitValidContract_Returns200_AndTransitionsToPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=qtkd_dev;Usernam&quot;···)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="06d94b86-525c-734f-b491-617e7cda8e6c">
+      <Execution id="ab6e38f1-b338-48cf-87e4-0e0cc770638a" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsNonExactTestDatabaseNames" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR03_CanTransition_RejectsDraftDirectlyToApproved" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="00df3156-b254-479d-d7c2-7280dd10c01c">
+      <Execution id="7c4e02b9-b4b5-4fa1-ab6b-dab0163a4186" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR03_CanTransition_RejectsDraftDirectlyToApproved" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsMissingConnectionString(connectionString: null)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="c23e9d5f-560e-ae49-7138-57a5ae3dd609">
+      <Execution id="5f23a785-5280-4ba2-add5-f3d1a2bffb2f" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsMissingConnectionString" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=latest;Username=&quot;···)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="90d4c052-5208-0ea5-f2c2-654e4b05d1d8">
+      <Execution id="e8b5fb82-988f-4c6e-bcd1-87f0c2f3b97c" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsNonExactTestDatabaseNames" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC04_UpdatePendingApprovalContract_Returns409_AndPreservesDatabase" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="7f1c47f7-2e88-60ae-5ce8-5a23bfecffaa">
+      <Execution id="d406afe5-4c14-47c6-8b30-34c896db3700" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC04_UpdatePendingApprovalContract_Returns409_AndPreservesDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsError_WhenDatesAreInvalidOrMissing" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="5f3a6ff8-cf4e-6354-54a9-274d8ca6d9eb">
+      <Execution id="68e38d1b-1285-4b23-961f-89a7ffc0ddea" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_ValidateForSubmit_ReturnsError_WhenDatesAreInvalidOrMissing" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsError_WhenCustomerIsInactive" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="d6ebf919-1b89-c38f-ddcb-5fb78c4bd07b">
+      <Execution id="9d6575db-205f-44cc-bae8-7b8b2b98ba4c" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_ValidateForSubmit_ReturnsError_WhenCustomerIsInactive" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Cancelled)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="202d836f-73eb-27f1-f133-10841b124aea">
+      <Execution id="3ed82737-5607-4cf5-8aab-f986d96dbf55" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsFalse_ForLockedStatuses" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC03_UpdateDraftContract_Returns200_AndUpdatesDatabase" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="b69fcef7-3600-ff6a-4d7d-f5c2e836ecd9">
+      <Execution id="78f0b525-9811-4622-8e4d-a0739280e635" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC03_UpdateDraftContract_Returns200_AndUpdatesDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC07_AttemptDraftDirectlyToApproved_Returns409_AndRemainsDraft" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="bbb1dbba-b46b-ba25-bf96-457d33642550">
+      <Execution id="ebfdcf2d-8cac-4033-a06f-aa9eed346f2e" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC07_AttemptDraftDirectlyToApproved_Returns409_AndRemainsDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR03_CanTransition_AllowsDraftToPendingApproval" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="a027a5a6-34e8-98f3-5491-e01a0f24eaa2">
+      <Execution id="ead5667f-a115-4154-a8c5-a0e309803d8e" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR03_CanTransition_AllowsDraftToPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsNoErrors_WhenAllConditionsAreValid" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="21a6aad7-501e-297f-36b2-50dd24fbfe6d">
+      <Execution id="f7bdc781-dfae-4731-be66-b49c34e083e6" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_ValidateForSubmit_ReturnsNoErrors_WhenAllConditionsAreValid" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC05_SubmitContractMissingCtr02Conditions_Returns400_AndRemainsDraft" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="beda4ed1-b2fd-5973-1b91-7cb3d144cd1d">
+      <Execution id="39d4f28b-e832-422f-8557-8adc008e1807" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC05_SubmitContractMissingCtr02Conditions_Returns400_AndRemainsDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Approved)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="6b92c1b4-c2b1-6364-f1bd-a9599ff3f08a">
+      <Execution id="9700de02-4035-4c5f-9a37-9862976a66b4" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsFalse_ForLockedStatuses" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_ValidateForSubmit_ReturnsError_WhenServiceTermsOrAttachmentsMissing" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="dd145ca7-867a-1597-6497-bcb66d74bd06">
+      <Execution id="174880e7-78d1-4121-a64d-9d9848693e11" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_ValidateForSubmit_ReturnsError_WhenServiceTermsOrAttachmentsMissing" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC01_CreateValidCustomer_Returns201_AndPersistsInDatabase" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="49025bff-b864-ed61-8893-8f0f0a3fc681">
+      <Execution id="5e19c3c9-ea10-47de-bec0-ee618f0f320b" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC01_CreateValidCustomer_Returns201_AndPersistsInDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsMissingConnectionString(connectionString: &quot;&quot;)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="fa72385e-571e-9110-b5a9-62894137fcde">
+      <Execution id="f3e6f47a-632e-46fd-8911-f4c5b1c36b3a" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsMissingConnectionString" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsTrue_ForDraftAndRevisionRequested(status: RevisionRequested)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="f3b2ea2d-ddad-f195-d05f-fa5a1eb4fb38">
+      <Execution id="a225d2bc-60ac-4ffb-86be-cc196d6af5f4" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsTrue_ForDraftAndRevisionRequested" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Expired)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="4e527d07-a67e-6b73-c88c-b4e99b68456c">
+      <Execution id="cd710cdc-5036-4926-bef6-595de37fe9ea" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsFalse_ForLockedStatuses" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR03_CanTransition_RejectsApprovedToPendingApproval" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="de3f282a-45c0-6ea1-c32f-a2bd4dd6b341">
+      <Execution id="1a3be4c6-07eb-400d-9d91-2dee282d30f3" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR03_CanTransition_RejectsApprovedToPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.QtkdApiIntegrationTests.TC02_CreateCustomerMissingRequiredFields_Returns400_AndDoesNotPersist" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="23dd6bde-3390-ae65-4352-7cc5b86c915a">
+      <Execution id="47401c3d-a74d-4176-ae1f-72a65e029a9d" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.QtkdApiIntegrationTests" name="TC02_CreateCustomerMissingRequiredFields_Returns400_AndDoesNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.TestDatabaseGuardTests.ValidateTestConnectionString_RejectsNonExactTestDatabaseNames(connectionString: &quot;Host=localhost;Port=5432;Database=qtkd_test_other;&quot;···)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="b27bbf5c-9652-12d6-75ac-e2c7097a83ca">
+      <Execution id="4e06c528-52f5-4f52-9b9d-defc1b6f4eb6" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.TestDatabaseGuardTests" name="ValidateTestConnectionString_RejectsNonExactTestDatabaseNames" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: PendingApproval)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="9e692a39-7065-56f6-8f44-abfa12ee8022">
+      <Execution id="34c9b229-0338-4a5a-a611-ea96466df05a" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsFalse_ForLockedStatuses" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_CanEdit_ReturnsFalse_ForLockedStatuses(status: Rejected)" storage="d:\git clone\lab-modern-phase02\tests\qtkd.tests\bin\debug\net10.0\qtkd.tests.dll" id="c28863f2-c0fb-66f0-48a4-4cb0bd4b60c4">
+      <Execution id="6fed679c-114b-4270-92bc-6f08f6c47621" />
+      <TestMethod codeBase="D:\Git Clone\Lab-Modern-Phase02\tests\QTKD.Tests\bin\Debug\net10.0\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_CanEdit_ReturnsFalse_ForLockedStatuses" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="b27bbf5c-9652-12d6-75ac-e2c7097a83ca" executionId="4e06c528-52f5-4f52-9b9d-defc1b6f4eb6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d58c6b34-fa9c-1bdb-1828-cc82b767fc2d" executionId="035675a1-c4d8-49b5-a010-d65c15aa4b43" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa72385e-571e-9110-b5a9-62894137fcde" executionId="f3e6f47a-632e-46fd-8911-f4c5b1c36b3a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="21a6aad7-501e-297f-36b2-50dd24fbfe6d" executionId="f7bdc781-dfae-4731-be66-b49c34e083e6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c23e9d5f-560e-ae49-7138-57a5ae3dd609" executionId="5f23a785-5280-4ba2-add5-f3d1a2bffb2f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dd145ca7-867a-1597-6497-bcb66d74bd06" executionId="174880e7-78d1-4121-a64d-9d9848693e11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5f3a6ff8-cf4e-6354-54a9-274d8ca6d9eb" executionId="68e38d1b-1285-4b23-961f-89a7ffc0ddea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a027a5a6-34e8-98f3-5491-e01a0f24eaa2" executionId="ead5667f-a115-4154-a8c5-a0e309803d8e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9e692a39-7065-56f6-8f44-abfa12ee8022" executionId="34c9b229-0338-4a5a-a611-ea96466df05a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="beda4ed1-b2fd-5973-1b91-7cb3d144cd1d" executionId="39d4f28b-e832-422f-8557-8adc008e1807" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="10dac074-6702-5b36-3be4-d9b6b92695f4" executionId="a433dace-d720-477a-bb7e-14e65cbd2404" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b69fcef7-3600-ff6a-4d7d-f5c2e836ecd9" executionId="78f0b525-9811-4622-8e4d-a0739280e635" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49025bff-b864-ed61-8893-8f0f0a3fc681" executionId="5e19c3c9-ea10-47de-bec0-ee618f0f320b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00df3156-b254-479d-d7c2-7280dd10c01c" executionId="7c4e02b9-b4b5-4fa1-ab6b-dab0163a4186" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="06d94b86-525c-734f-b491-617e7cda8e6c" executionId="ab6e38f1-b338-48cf-87e4-0e0cc770638a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6b92c1b4-c2b1-6364-f1bd-a9599ff3f08a" executionId="9700de02-4035-4c5f-9a37-9862976a66b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="383d8374-605a-0a41-80f0-651a16ff7591" executionId="85bcbfdf-4573-4db6-871f-e1db747997e9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4815faf6-426e-7d61-7e55-0592e733142e" executionId="e4db67b1-da54-4abd-bc87-0d4a229bd351" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f3b2ea2d-ddad-f195-d05f-fa5a1eb4fb38" executionId="a225d2bc-60ac-4ffb-86be-cc196d6af5f4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="63a2963b-5e25-80a5-2af0-9e68db5daa61" executionId="7f13d5d1-7c33-47e3-9c97-8b2bfd8249da" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="23dd6bde-3390-ae65-4352-7cc5b86c915a" executionId="47401c3d-a74d-4176-ae1f-72a65e029a9d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c28863f2-c0fb-66f0-48a4-4cb0bd4b60c4" executionId="6fed679c-114b-4270-92bc-6f08f6c47621" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4e527d07-a67e-6b73-c88c-b4e99b68456c" executionId="cd710cdc-5036-4926-bef6-595de37fe9ea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f1c47f7-2e88-60ae-5ce8-5a23bfecffaa" executionId="d406afe5-4c14-47c6-8b30-34c896db3700" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="90d4c052-5208-0ea5-f2c2-654e4b05d1d8" executionId="e8b5fb82-988f-4c6e-bcd1-87f0c2f3b97c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="202d836f-73eb-27f1-f133-10841b124aea" executionId="3ed82737-5607-4cf5-8aab-f986d96dbf55" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c6e0f710-dde6-2aee-e615-0827bbc1b1f6" executionId="7fd26394-e64b-4246-bf49-0946d5fc4f2d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d6ebf919-1b89-c38f-ddcb-5fb78c4bd07b" executionId="9d6575db-205f-44cc-bae8-7b8b2b98ba4c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="de3f282a-45c0-6ea1-c32f-a2bd4dd6b341" executionId="1a3be4c6-07eb-400d-9d91-2dee282d30f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7833bfe5-4ae6-8609-6f86-b309fdfba5c1" executionId="784eef3c-7f80-48c1-a9de-a30a427642a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bbb1dbba-b46b-ba25-bf96-457d33642550" executionId="ebfdcf2d-8cac-4033-a06f-aa9eed346f2e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="21836987-b403-2b3d-7ab8-74788e5eb7fa" executionId="d8155e1f-9b43-4707-9322-5cfe3fbe6005" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="32" executed="32" passed="32" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.14)&#xD;
+[xUnit.net 00:00:00.14]   Discovering: QTKD.Tests&#xD;
+[xUnit.net 00:00:00.19]   Discovered:  QTKD.Tests&#xD;
+[xUnit.net 00:00:00.21]   Starting:    QTKD.Tests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Git Clone\Lab-Modern-Phase02\src\QTKD.Api&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (15ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "MigrationId", "ProductVersion"&#xD;
+      FROM "__EFMigrationsHistory"&#xD;
+      ORDER BY "MigrationId";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (&#xD;
+          "MigrationId" character varying(150) NOT NULL,&#xD;
+          "ProductVersion" character varying(32) NOT NULL,&#xD;
+          CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "MigrationId", "ProductVersion"&#xD;
+      FROM "__EFMigrationsHistory"&#xD;
+      ORDER BY "MigrationId";&#xD;
+info: Microsoft.EntityFrameworkCore.Migrations[20405]&#xD;
+      No migrations were applied. The database is already up to date.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (27ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (44ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (26ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (7ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "ContractAttachments" ("Id", "ContractId", "FileName", "StorageKey")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p='?', @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" AS c&#xD;
+      SET "Status" = @p&#xD;
+      WHERE c."Id" = @id AND c."Status" = 'Draft'&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (25ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "ContractAttachments" ("Id", "ContractId", "FileName", "StorageKey")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p='?', @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" AS c&#xD;
+      SET "Status" = @p&#xD;
+      WHERE c."Id" = @id AND c."Status" = 'Draft'&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (24ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?', @p7='?' (DbType = Guid), @p4='?', @p5='?', @p6='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "ContractAttachments" ("Id", "ContractId", "FileName", "StorageKey")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+      UPDATE "Contracts" SET "PaymentTerms" = @p4, "ServiceTerms" = @p5, "Value" = @p6&#xD;
+      WHERE "Id" = @p7;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (25ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "ContractAttachments" ("Id", "ContractId", "FileName", "StorageKey")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p='?', @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" AS c&#xD;
+      SET "Status" = @p&#xD;
+      WHERE c."Id" = @id AND c."Status" = 'Draft'&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (24ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "ContractAttachments" ("Id", "ContractId", "FileName", "StorageKey")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p='?', @id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE "Contracts" AS c&#xD;
+      SET "Status" = @p&#xD;
+      WHERE c."Id" = @id AND c."Status" = 'Draft'&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."Value", s."Id0", s."Address", s."Code", s."ContactInfo", s."Name", s."RepresentativeName", s."Status0", s."TaxCode", c1."Id", c1."ContractId", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."Name", c0."RepresentativeName", c0."Status" AS "Status0", c0."TaxCode"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@request_CustomerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."Name", c."RepresentativeName", c."Status", c."TaxCode"&#xD;
+      FROM "Customers" AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?' (DbType = Guid), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Contracts" ("Id", "ContractNo", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "Value")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "ContractAttachments" ("Id", "ContractId", "FileName", "StorageKey")&#xD;
+      VALUES (@p0, @p1, @p2, @p3);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."StartDate", s."EndDate", s."Status", s."Value", s."PaymentTerms", s."ServiceTerms", s."Id0", s."Code", s."Name", s."Status0", c1."Id", c1."FileName", c1."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."StartDate", c."EndDate", c."Status", c."Value", c."PaymentTerms", c."ServiceTerms", c0."Id" AS "Id0", c0."Code", c0."Name", c0."Status" AS "Status0"&#xD;
+          FROM "Contracts" AS c&#xD;
+          INNER JOIN "Customers" AS c0 ON c."CustomerId" = c0."Id"&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 2&#xD;
+      ) AS s&#xD;
+      LEFT JOIN "ContractAttachments" AS c1 ON s."Id" = c1."ContractId"&#xD;
+      ORDER BY s."Id", s."Id0", c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c1."Id", c1."ContractNo", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."Value", c0."Id", c0."ContractId", c0."FileName", c0."StorageKey"&#xD;
+      FROM (&#xD;
+          SELECT c."Id", c."ContractNo", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."Value"&#xD;
+          FROM "Contracts" AS c&#xD;
+          WHERE c."Id" = @id&#xD;
+          LIMIT 1&#xD;
+      ) AS c1&#xD;
+      LEFT JOIN "ContractAttachments" AS c0 ON c1."Id" = c0."ContractId"&#xD;
+      ORDER BY c1."Id"&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      TRUNCATE TABLE&#xD;
+    public."ContractAttachments",&#xD;
+    public."PriceItems",&#xD;
+    public."PriceLists",&#xD;
+    public."Contracts",&#xD;
+    public."Customers"&#xD;
+RESTART IDENTITY CASCADE;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM "Customers" AS c&#xD;
+          WHERE c."Code" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?', @p2='?', @p3='?', @p4='?', @p5='?', @p6='?', @p7='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "Customers" ("Id", "Address", "Code", "ContactInfo", "Name", "RepresentativeName", "Status", "TaxCode")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:02.78]   Finished:    QTKD.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
