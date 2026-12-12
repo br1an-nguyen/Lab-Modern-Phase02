@@ -35,13 +35,13 @@ Trong phạm vi tuần 06, US03 mô phỏng bước chuyển `Draft` sang `Pendi
 
 ### Bước 1 Dùng lại nền tảng tuần 05 và chuẩn hóa phản hồi API
 
-Ứng dụng dùng các entity, quan hệ và migration đã có từ tuần 05. Controller nhận request và trả DTO. Service kiểm tra quy tắc nghiệp vụ, còn `QtkdDbContext` thực hiện truy vấn và ghi dữ liệu vào PostgreSQL. [Program.cs](../src/QTKD.Api/Program.cs) · [QtkdDbContext.cs](../src/QTKD.Api/Data/QtkdDbContext.cs)
+Ứng dụng dùng các entity, quan hệ và migration đã có từ tuần 05. Controller nhận request và trả DTO. Service kiểm tra quy tắc nghiệp vụ, còn `QtkdDbContext` thực hiện truy vấn và ghi dữ liệu vào PostgreSQL. [Program.cs](../../src/QTKD.Api/Program.cs) · [QtkdDbContext.cs](../../src/QTKD.Api/Data/QtkdDbContext.cs)
 
-Các endpoint mới trả `200 OK` khi đọc hoặc cập nhật thành công và `201 Created` khi tạo bản ghi. Lỗi nghiệp vụ trả `ProblemDetails` với mã HTTP, thông báo và trường `code` để bên gọi nhận diện nguyên nhân. [ServiceResult.cs](../src/QTKD.Api/Services/ServiceResult.cs)
+Các endpoint mới trả `200 OK` khi đọc hoặc cập nhật thành công và `201 Created` khi tạo bản ghi. Lỗi nghiệp vụ trả `ProblemDetails` với mã HTTP, thông báo và trường `code` để bên gọi nhận diện nguyên nhân. [ServiceResult.cs](../../src/QTKD.Api/Services/ServiceResult.cs)
 
 ### Bước 2 Mở rộng chức năng Customer
 
-Tuần 06 bổ sung xem chi tiết, tạo mới và cập nhật Customer trên API danh sách đã có từ tuần 05. Customer mới được khởi tạo với trạng thái `Active`. [CustomersController.cs](../src/QTKD.Api/Controllers/CustomersController.cs) · [CustomerService.cs](../src/QTKD.Api/Services/CustomerService.cs)
+Tuần 06 bổ sung xem chi tiết, tạo mới và cập nhật Customer trên API danh sách đã có từ tuần 05. Customer mới được khởi tạo với trạng thái `Active`. [CustomersController.cs](../../src/QTKD.Api/Controllers/CustomersController.cs) · [CustomerService.cs](../../src/QTKD.Api/Services/CustomerService.cs)
 
 | Phương thức | Endpoint | Hành vi và kiểm tra chính |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Tuần 06 bổ sung xem chi tiết, tạo mới và cập nhật Customer trên 
 
 ### Bước 3 Xây dựng chức năng Pricing
 
-Bảng giá mới liên kết với một Contract, có thời hạn và phiên bản. Mỗi PriceItem thuộc một PriceList và có mã dịch vụ cùng đơn giá. [PriceListsController.cs](../src/QTKD.Api/Controllers/PriceListsController.cs) · [PricingService.cs](../src/QTKD.Api/Services/PricingService.cs)
+Bảng giá mới liên kết với một Contract, có thời hạn và phiên bản. Mỗi PriceItem thuộc một PriceList và có mã dịch vụ cùng đơn giá. [PriceListsController.cs](../../src/QTKD.Api/Controllers/PriceListsController.cs) · [PricingService.cs](../../src/QTKD.Api/Services/PricingService.cs)
 
 | Phương thức | Endpoint | Hành vi và kiểm tra chính |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ Bảng giá mới liên kết với một Contract, có thời hạn và phiên 
 
 ### Bước 4 Mở rộng chức năng Contract và triển khai US03
 
-Hợp đồng được tạo ở trạng thái `Draft` và liên kết với một Customer đang `Active`. Khi nhận yêu cầu submit, service kiểm tra trạng thái, Customer, ngày hiệu lực, điều khoản dịch vụ và metadata tệp đính kèm. Nếu đủ điều kiện, service lưu trạng thái `PendingApproval`. [ContractsController.cs](../src/QTKD.Api/Controllers/ContractsController.cs) · [ContractService.cs](../src/QTKD.Api/Services/ContractService.cs)
+Hợp đồng được tạo ở trạng thái `Draft` và liên kết với một Customer đang `Active`. Khi nhận yêu cầu submit, service kiểm tra trạng thái, Customer, ngày hiệu lực, điều khoản dịch vụ và metadata tệp đính kèm. Nếu đủ điều kiện, service lưu trạng thái `PendingApproval`. [ContractsController.cs](../../src/QTKD.Api/Controllers/ContractsController.cs) · [ContractService.cs](../../src/QTKD.Api/Services/ContractService.cs)
 
 | Phương thức | Endpoint | Hành vi và kiểm tra chính |
 | --- | --- | --- |
@@ -236,7 +236,7 @@ Khi API lắng nghe ở cổng 5080, chạy các request ở Bước 5 theo th�
 
 ## 4 Đối chiếu US03 và CTR-01–03 với mã nguồn
 
-| Quy tắc | Cách xử lý trong [ContractService.cs](../src/QTKD.Api/Services/ContractService.cs) | Kết quả và minh chứng |
+| Quy tắc | Cách xử lý trong [ContractService.cs](../../src/QTKD.Api/Services/ContractService.cs) | Kết quả và minh chứng |
 | --- | --- | --- |
 | CTR-01 | `UpdateContractAsync` chỉ cho sửa ở `Draft` hoặc `RevisionRequested` | Cập nhật Draft trả `200` ở Hình 5. Sửa khi chờ duyệt trả `409` ở Hình 8 |
 | CTR-02 | `SubmitContractAsync` kiểm tra Customer `Active`, đủ ngày hiệu lực theo thứ tự, có điều khoản và metadata tệp | Thiếu điều khoản và tệp trả `400` ở Hình 3. Hình 4 cho thấy dữ liệu vẫn ở Draft |

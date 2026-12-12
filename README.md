@@ -4,9 +4,9 @@ Repository thực hành xây dựng hệ thống Quản trị kinh doanh (QTKD) 
 
 ## Báo cáo thực hành
 
-- [Tuần 05 — Xây dựng nền tảng QTKD](Week05_report/README.md)
-- [Tuần 06 — Lập trình chức năng &amp; Quy tắc nghiệp vụ](Week06_report/README.md)
-- [Tuần 07 — Kiểm thử tự động (xUnit), sửa lỗi &amp; hoàn thiện](Week07_report/README.md)
+- [Tuần 05 — Xây dựng nền tảng QTKD](docs/Week05_report/README.md)
+- [Tuần 06 — Lập trình chức năng &amp; Quy tắc nghiệp vụ](docs/Week06_report/README.md)
+- [Tuần 07 — Kiểm thử tự động (xUnit), sửa lỗi &amp; hoàn thiện](docs/Week07_report/README.md)
 
 ## Cấu trúc repository
 
@@ -15,9 +15,9 @@ QTKD.sln                    Solution QTKD (API + Tests)
 src/QTKD.Api/               Mã nguồn Web API, Domain/ContractRules, Services và EF Core migrations
 tests/QTKD.Tests/           Project kiểm thử xUnit (Unit/ và Integration/)
 docs/                       Tài liệu đặc tả, thiết kế API tuần 05–06 và Postman collection
-Week05_report/              Báo cáo tuần 05, diagram và minh chứng
-Week06_report/              Báo cáo tuần 06 và minh chứng demo
-Week07_report/              Báo cáo tuần 07 và file kết quả kiểm thử (.trx)
+docs/Week05_report/              Báo cáo tuần 05, diagram và minh chứng
+docs/Week06_report/              Báo cáo tuần 06 và minh chứng demo
+docs/Week07_report/              Báo cáo tuần 07 và file kết quả kiểm thử (.trx)
 global.json                 Phiên bản .NET SDK (10.0.403)
 dotnet-tools.json           Công cụ dotnet-ef cục bộ
 ```
@@ -111,7 +111,8 @@ try {
     $runId = Get-Date -Format 'yyyyMMddHHmmss'
     $customerBody = @{ code = "KH-W06-$runId"; name = 'Công ty Demo Tuần 06'; address = 'TP. Hồ Chí Minh' } | ConvertTo-Json
     $customer = Invoke-RestMethod "$baseUrl/api/customers" -Method Post -ContentType 'application/json; charset=utf-8' -Body $customerBody
-    $customer | Select-Object id, code, name, status
+    Write-Host "`n1. Customer vừa tạo"
+    $customer | Format-List id, code, name, status | Out-Host
 
     $contractBody = @{
         contractNo = "HD-W06-$runId"; customerId = $customer.id
@@ -119,7 +120,8 @@ try {
         paymentTerms = 'Thanh toán trong 30 ngày'; serviceTerms = $null
     } | ConvertTo-Json
     $contract = Invoke-RestMethod "$baseUrl/api/contracts" -Method Post -ContentType 'application/json; charset=utf-8' -Body $contractBody
-    $contract | Select-Object id, contractNo, status, serviceTerms
+    Write-Host "`n2. Contract mới ở trạng thái Draft"
+    $contract | Format-List id, contractNo, status, serviceTerms | Out-Host
 
     try {
         Invoke-WebRequest "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post -UseBasicParsing | Out-Null
@@ -127,12 +129,12 @@ try {
     } catch {
         $response = $_.Exception.Response
         if ($null -eq $response -or [int]$response.StatusCode -ne 400) { throw }
-        [int]$response.StatusCode
+        Write-Host "`n3. Submit thiếu điều kiện (HTTP $([int]$response.StatusCode) như dự kiến)"
         if ($_.ErrorDetails.Message) {
-            $_.ErrorDetails.Message
+            Write-Host $_.ErrorDetails.Message
         } else {
             $reader = New-Object System.IO.StreamReader($response.GetResponseStream())
-            try { $reader.ReadToEnd() } finally { $reader.Dispose() }
+            try { Write-Host $reader.ReadToEnd() } finally { $reader.Dispose() }
         }
     }
 
@@ -142,19 +144,22 @@ try {
         serviceTerms = 'Cung cấp dịch vụ bốc xếp và lưu kho.'
         attachments = @(@{ fileName = 'hop-dong-demo-w06.pdf'; storageKey = 'contracts/hop-dong-demo-w06.pdf' })
     } | ConvertTo-Json -Depth 5
-    Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)" -Method Put -ContentType 'application/json; charset=utf-8' -Body $updateBody |
-        Select-Object contractNo, status, serviceTerms, attachments
+    $updated = Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)" -Method Put -ContentType 'application/json; charset=utf-8' -Body $updateBody
+    Write-Host "`n4. Contract sau PUT"
+    $updated | Select-Object contractNo, status, serviceTerms, @{Name='attachmentCount'; Expression={$_.attachments.Count}} | Format-List | Out-Host
 
-    Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
-        Select-Object previousStatus, currentStatus, alreadySubmitted
-    Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
-        Select-Object currentStatus, alreadySubmitted
+    $submitted = Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post
+    Write-Host "`n5. Submit sau khi bổ sung"
+    $submitted | Format-List previousStatus, currentStatus, alreadySubmitted | Out-Host
+    $submittedAgain = Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post
+    Write-Host "`n6. Submit lặp"
+    $submittedAgain | Format-List currentStatus, alreadySubmitted | Out-Host
 } finally {
     $ErrorActionPreference = $previousErrorActionPreference
 }
 ```
 
-Kết quả: tạo Customer và Contract trả `201`; lần Submit thiếu điều kiện trả `400` với `CTR_02_VALIDATION_FAILED`; sau PUT, Submit chuyển `Draft` sang `PendingApproval`; Submit lặp trả `alreadySubmitted = true`. Có thể đối chiếu cùng `contract.id` bằng câu SQL trong [báo cáo tuần 06](Week06_report/README.md).
+Kết quả: tạo Customer và Contract trả `201`; lần Submit thiếu điều kiện trả `400` với `CTR_02_VALIDATION_FAILED`; sau PUT, Submit chuyển `Draft` sang `PendingApproval`; Submit lặp trả `alreadySubmitted = true`. Có thể đối chiếu cùng `contract.id` bằng câu SQL trong [báo cáo tuần 06](docs/Week06_report/README.md).
 
 ### 6. Demo tuần 07 — Unit Test và Integration Test
 
@@ -170,4 +175,4 @@ if ($exists -ne '1') {
 dotnet test QTKD.sln --logger 'trx;LogFileName=demo-tests.trx' --results-directory TestResults --verbosity quiet
 ```
 
-Kết quả mong đợi của phiên bản hiện tại: **32 test đạt** (23 Unit, 9 Integration). Integration test dùng `qtkd_test` trên cổng `5432`, tự áp dụng migration và **dọn dữ liệu các bảng nghiệp vụ trong database test** giữa các test. Chỉ dùng database `qtkd_test` này cho test. Kết quả TRX mới ở `TestResults/demo-tests.trx`. Xem [báo cáo tuần 07](Week07_report/README.md).
+Kết quả mong đợi của phiên bản hiện tại: **32 test đạt** (23 Unit, 9 Integration). Integration test dùng `qtkd_test` trên cổng `5432`, tự áp dụng migration và **dọn dữ liệu các bảng nghiệp vụ trong database test** giữa các test. Chỉ dùng database `qtkd_test` này cho test. Kết quả TRX mới ở `TestResults/demo-tests.trx`. Xem [báo cáo tuần 07](docs/Week07_report/README.md).
