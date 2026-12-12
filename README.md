@@ -67,7 +67,7 @@ if ($exists -ne '1') {
 }
 ```
 
-Hai biến `ConnectionStrings__Qtkd` và `ConnectionStrings__QtkdTest` chỉ có hiệu lực trong cửa sổ này; không ghi mật khẩu vào Git. **Không dùng `dotnet user-secrets set` cho bản clone trên cùng máy:** các clone chia sẻ `UserSecretsId` của project. Nếu mở PowerShell mới để chạy EF hoặc test, gán lại hai biến môi trường; cửa sổ thứ hai dùng để gọi HTTP không cần mật khẩu.
+Hai biến `ConnectionStrings__Qtkd` và `ConnectionStrings__QtkdTest` chỉ có hiệu lực trong cửa sổ này; không ghi mật khẩu vào Git. Nếu mở PowerShell mới để chạy EF hoặc test, gán lại hai biến môi trường; cửa sổ thứ hai dùng để gọi HTTP không cần mật khẩu.
 
 ### 3. Migration và seed
 
@@ -102,39 +102,56 @@ Kết quả: danh sách có ít nhất hai khách hàng mẫu `KH-MP`, `KH-AB` �
 
 ### 5. Demo tuần 06 — quy tắc hợp đồng và Submit
 
-Trong **cửa sổ thứ hai** (API vẫn chạy), tạo mã duy nhất mỗi lượt và chạy tuần tự:
+Trong **cửa sổ thứ hai** (API vẫn chạy), dán và chạy cả khối dưới đây một lần. Khối lệnh dùng được với Windows PowerShell 5.1; nếu một bước tạo dữ liệu thất bại, các bước sau sẽ không chạy:
 
 ```powershell
-$runId = Get-Date -Format 'yyyyMMddHHmmss'
-$customerBody = @{ code = "KH-W06-$runId"; name = 'Công ty Demo Tuần 06'; address = 'TP. Hồ Chí Minh' } | ConvertTo-Json
-$customer = Invoke-RestMethod "$baseUrl/api/customers" -Method Post -ContentType 'application/json' -Body $customerBody
-$customer | Select-Object id, code, name, status
+$previousErrorActionPreference = $ErrorActionPreference
+try {
+    $ErrorActionPreference = 'Stop'
+    $runId = Get-Date -Format 'yyyyMMddHHmmss'
+    $customerBody = @{ code = "KH-W06-$runId"; name = 'Công ty Demo Tuần 06'; address = 'TP. Hồ Chí Minh' } | ConvertTo-Json
+    $customer = Invoke-RestMethod "$baseUrl/api/customers" -Method Post -ContentType 'application/json; charset=utf-8' -Body $customerBody
+    $customer | Select-Object id, code, name, status
 
-$contractBody = @{
-    contractNo = "HD-W06-$runId"; customerId = $customer.id
-    startDate = '2026-12-01'; endDate = '2027-11-30'; value = 150000000
-    paymentTerms = 'Thanh toán trong 30 ngày'; serviceTerms = $null
-} | ConvertTo-Json
-$contract = Invoke-RestMethod "$baseUrl/api/contracts" -Method Post -ContentType 'application/json' -Body $contractBody
-$contract | Select-Object id, contractNo, status, serviceTerms
+    $contractBody = @{
+        contractNo = "HD-W06-$runId"; customerId = $customer.id
+        startDate = '2026-12-01'; endDate = '2027-11-30'; value = 150000000
+        paymentTerms = 'Thanh toán trong 30 ngày'; serviceTerms = $null
+    } | ConvertTo-Json
+    $contract = Invoke-RestMethod "$baseUrl/api/contracts" -Method Post -ContentType 'application/json; charset=utf-8' -Body $contractBody
+    $contract | Select-Object id, contractNo, status, serviceTerms
 
-$missing = Invoke-WebRequest "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post -SkipHttpErrorCheck
-$missing.StatusCode
-if ($missing.Content -is [byte[]]) { [Text.Encoding]::UTF8.GetString($missing.Content) } else { $missing.Content }
+    try {
+        Invoke-WebRequest "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post -UseBasicParsing | Out-Null
+        throw 'Submit thiếu điều kiện nhưng không trả HTTP 400.'
+    } catch {
+        $response = $_.Exception.Response
+        if ($null -eq $response -or [int]$response.StatusCode -ne 400) { throw }
+        [int]$response.StatusCode
+        if ($_.ErrorDetails.Message) {
+            $_.ErrorDetails.Message
+        } else {
+            $reader = New-Object System.IO.StreamReader($response.GetResponseStream())
+            try { $reader.ReadToEnd() } finally { $reader.Dispose() }
+        }
+    }
 
-$updateBody = @{
-    startDate = '2026-12-01'; endDate = '2027-11-30'; value = 150000000
-    paymentTerms = 'Thanh toán trong 30 ngày'
-    serviceTerms = 'Cung cấp dịch vụ bốc xếp và lưu kho.'
-    attachments = @(@{ fileName = 'hop-dong-demo-w06.pdf'; storageKey = 'contracts/hop-dong-demo-w06.pdf' })
-} | ConvertTo-Json -Depth 5
-Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)" -Method Put -ContentType 'application/json' -Body $updateBody |
-    Select-Object contractNo, status, serviceTerms, attachments
+    $updateBody = @{
+        startDate = '2026-12-01'; endDate = '2027-11-30'; value = 150000000
+        paymentTerms = 'Thanh toán trong 30 ngày'
+        serviceTerms = 'Cung cấp dịch vụ bốc xếp và lưu kho.'
+        attachments = @(@{ fileName = 'hop-dong-demo-w06.pdf'; storageKey = 'contracts/hop-dong-demo-w06.pdf' })
+    } | ConvertTo-Json -Depth 5
+    Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)" -Method Put -ContentType 'application/json; charset=utf-8' -Body $updateBody |
+        Select-Object contractNo, status, serviceTerms, attachments
 
-Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
-    Select-Object previousStatus, currentStatus, alreadySubmitted
-Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
-    Select-Object currentStatus, alreadySubmitted
+    Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
+        Select-Object previousStatus, currentStatus, alreadySubmitted
+    Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
+        Select-Object currentStatus, alreadySubmitted
+} finally {
+    $ErrorActionPreference = $previousErrorActionPreference
+}
 ```
 
 Kết quả: tạo Customer và Contract trả `201`; lần Submit thiếu điều kiện trả `400` với `CTR_02_VALIDATION_FAILED`; sau PUT, Submit chuyển `Draft` sang `PendingApproval`; Submit lặp trả `alreadySubmitted = true`. Có thể đối chiếu cùng `contract.id` bằng câu SQL trong [báo cáo tuần 06](Week06_report/README.md).
