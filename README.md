@@ -5,8 +5,8 @@ Repository thực hành xây dựng hệ thống Quản trị kinh doanh (QTKD) 
 ## Báo cáo thực hành
 
 - [Tuần 05 — Xây dựng nền tảng QTKD](Week05_report/README.md)
-- [Tuần 06 — Lập trình chức năng & Quy tắc nghiệp vụ](Week06_report/README.md)
-- [Tuần 07 — Kiểm thử tự động (xUnit), sửa lỗi & hoàn thiện](Week07_report/README.md)
+- [Tuần 06 — Lập trình chức năng &amp; Quy tắc nghiệp vụ](Week06_report/README.md)
+- [Tuần 07 — Kiểm thử tự động (xUnit), sửa lỗi &amp; hoàn thiện](Week07_report/README.md)
 
 ## Cấu trúc repository
 
@@ -22,40 +22,135 @@ global.json                 Phiên bản .NET SDK (10.0.403)
 dotnet-tools.json           Công cụ dotnet-ef cục bộ
 ```
 
-## Hướng dẫn chạy lại toàn bộ hệ thống (Clone → Cấu hình → Migration → API → Test)
+## Hướng dẫn run
 
-### 1. Khôi phục công cụ và build solution
+Hướng dẫn này dùng **PowerShell 7 trên Windows**, Git, .NET SDK `10.0.403` (xem `global.json`) và PostgreSQL 18. Thay đường dẫn PostgreSQL nếu máy cài ở vị trí khác. Người clone tự đặt mật khẩu; không cần file credential hoặc script từ máy khác.
+
+### 1. Clone và build
+
+Chọn thư mục đích chưa tồn tại. Nếu đã clone, chỉ cần chuyển vào thư mục đó.
 
 ```powershell
+git clone https://github.com/br1an-nguyen/Lab-Modern-Phase02.git D:\Lab-Modern-Phase02-Video
+Set-Location D:\Lab-Modern-Phase02-Video
 dotnet tool restore
 dotnet restore QTKD.sln
 dotnet build QTKD.sln --no-restore
 ```
 
-### 2. Cấu hình chuỗi kết nối PostgreSQL cục bộ
+Kết quả: `QTKD.Api` và `QTKD.Tests` đều build thành công. Repo đã chứa migration; **không tạo migration mới** khi demo.
 
-Thay `MAT_KHAU_LOCAL` bằng mật khẩu PostgreSQL thực tế (không commit mật khẩu lên Git):
+### 2. Cấu hình PostgreSQL hiện có
+
+Dùng PostgreSQL ở `localhost:5432`. Database **`qtkd_demo`** dành cho API; database **`qtkd_test`** chỉ dành cho test tuần 07 và sẽ được tạo ở mục 6.
+
+Trong **cửa sổ PowerShell thứ nhất**, thay cả hai chữ `matkhau` bằng mật khẩu PostgreSQL của máy đang clone. Đây là giá trị ví dụ, không phải mật khẩu mặc định. Thay `$pgBin` nếu PostgreSQL được cài ở đường dẫn khác.
 
 ```powershell
+$pgBin = 'C:\Program Files\PostgreSQL\18\bin'
 $env:ASPNETCORE_ENVIRONMENT = 'Development'
-dotnet user-secrets set 'ConnectionStrings:Qtkd' 'Host=localhost;Port=5432;Database=qtkd_dev;Username=postgres;Password=MAT_KHAU_LOCAL' --project src/QTKD.Api
-dotnet user-secrets set 'ConnectionStrings:QtkdTest' 'Host=localhost;Port=5432;Database=qtkd_test;Username=postgres;Password=MAT_KHAU_LOCAL' --project tests/QTKD.Tests
+$env:ConnectionStrings__Qtkd = "Host=localhost;Port=5432;Database=qtkd_demo;Username=postgres;Password=matkhau"
+$env:ConnectionStrings__QtkdTest = "Host=localhost;Port=5432;Database=qtkd_test;Username=postgres;Password=matkhau"
 ```
 
-> **Lưu ý cho kiểm thử tự động:** Integration test bắt buộc cấu hình tường minh `ConnectionStrings:QtkdTest` (qua User Secrets của `tests/QTKD.Tests` hoặc biến môi trường `ConnectionStrings__QtkdTest`) trỏ tới **đúng database `qtkd_test`** — không tự suy ra từ `ConnectionStrings:Qtkd` và từ chối mọi tên database khác (như `qtkd_dev`, `latest`). Khuyến nghị dùng tài khoản PostgreSQL chỉ có quyền trên `qtkd_test`.
+Kiểm tra kết nối và tạo `qtkd_demo` nếu chưa có. `psql`/`createdb` sẽ hỏi mật khẩu PostgreSQL khi cần; dùng cùng mật khẩu đã thay ở trên.
 
-### 3. Cập nhật database, nạp dữ liệu mẫu và chạy API
+```powershell
+& "$pgBin\psql.exe" -X -h localhost -p 5432 -U postgres -d postgres -At -c 'SELECT 1;'
+if ($LASTEXITCODE -ne 0) { throw 'Không kết nối được PostgreSQL trên cổng 5432.' }
+
+$exists = & "$pgBin\psql.exe" -X -h localhost -p 5432 -U postgres -d postgres -At -c "SELECT 1 FROM pg_database WHERE datname = 'qtkd_demo';"
+if ($LASTEXITCODE -ne 0) { throw 'Không kiểm tra được database qtkd_demo.' }
+if ($exists -ne '1') {
+    & "$pgBin\createdb.exe" -h localhost -p 5432 -U postgres qtkd_demo
+    if ($LASTEXITCODE -ne 0) { throw 'Không tạo được database qtkd_demo.' }
+}
+```
+
+Hai biến `ConnectionStrings__Qtkd` và `ConnectionStrings__QtkdTest` chỉ có hiệu lực trong cửa sổ này; không ghi mật khẩu vào Git. **Không dùng `dotnet user-secrets set` cho bản clone trên cùng máy:** các clone chia sẻ `UserSecretsId` của project. Nếu mở PowerShell mới để chạy EF hoặc test, gán lại hai biến môi trường; cửa sổ thứ hai dùng để gọi HTTP không cần mật khẩu.
+
+### 3. Migration và seed
+
+Trong cửa sổ thứ nhất, sau khi cấu hình:
 
 ```powershell
 dotnet ef database update --project src/QTKD.Api
 dotnet run --project src/QTKD.Api -- --seed
-dotnet run --project src/QTKD.Api
 ```
 
-API lắng nghe tại `http://localhost:5080`.
+Kết quả: migration `InitialCreate` tạo schema trong `qtkd_demo`; seeder nạp dữ liệu mẫu. Nếu dùng lại database, EF không áp dụng migration đã có lần nữa và seeder giữ bản ghi mẫu hiện có.
 
-### 4. Chạy bộ kiểm thử tự động (Unit + Integration)
+### 4. Demo tuần 05 — nền tảng và API GET
+
+Chạy API trong **cửa sổ thứ nhất**.
 
 ```powershell
-dotnet test QTKD.sln --logger "trx;LogFileName=week07-test-results.trx" --results-directory Week07_report/evidence
+$env:ASPNETCORE_URLS = 'http://localhost:5082'
+dotnet run --project src/QTKD.Api --no-launch-profile
 ```
+
+Giữ API chạy. Mở **cửa sổ PowerShell thứ hai** để gọi HTTP; cửa sổ này không cần mật khẩu:
+
+```powershell
+$baseUrl = 'http://localhost:5082'
+Invoke-RestMethod "$baseUrl/api/customers" | Format-Table code, name, status
+Invoke-RestMethod "$baseUrl/api/contracts/33333333-3333-4333-8333-333333333333" |
+    Select-Object contractNo, status, serviceTerms
+```
+
+Kết quả: danh sách có ít nhất hai khách hàng mẫu `KH-MP`, `KH-AB` ở trạng thái `Active`; hợp đồng `HD-2026-018` ở trạng thái `Draft`. Trên máy đã có dữ liệu từ lượt demo trước, danh sách có thể có thêm bản ghi.
+
+### 5. Demo tuần 06 — quy tắc hợp đồng và Submit
+
+Trong **cửa sổ thứ hai** (API vẫn chạy), tạo mã duy nhất mỗi lượt và chạy tuần tự:
+
+```powershell
+$runId = Get-Date -Format 'yyyyMMddHHmmss'
+$customerBody = @{ code = "KH-W06-$runId"; name = 'Công ty Demo Tuần 06'; address = 'TP. Hồ Chí Minh' } | ConvertTo-Json
+$customer = Invoke-RestMethod "$baseUrl/api/customers" -Method Post -ContentType 'application/json' -Body $customerBody
+$customer | Select-Object id, code, name, status
+
+$contractBody = @{
+    contractNo = "HD-W06-$runId"; customerId = $customer.id
+    startDate = '2026-12-01'; endDate = '2027-11-30'; value = 150000000
+    paymentTerms = 'Thanh toán trong 30 ngày'; serviceTerms = $null
+} | ConvertTo-Json
+$contract = Invoke-RestMethod "$baseUrl/api/contracts" -Method Post -ContentType 'application/json' -Body $contractBody
+$contract | Select-Object id, contractNo, status, serviceTerms
+
+$missing = Invoke-WebRequest "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post -SkipHttpErrorCheck
+$missing.StatusCode
+if ($missing.Content -is [byte[]]) { [Text.Encoding]::UTF8.GetString($missing.Content) } else { $missing.Content }
+
+$updateBody = @{
+    startDate = '2026-12-01'; endDate = '2027-11-30'; value = 150000000
+    paymentTerms = 'Thanh toán trong 30 ngày'
+    serviceTerms = 'Cung cấp dịch vụ bốc xếp và lưu kho.'
+    attachments = @(@{ fileName = 'hop-dong-demo-w06.pdf'; storageKey = 'contracts/hop-dong-demo-w06.pdf' })
+} | ConvertTo-Json -Depth 5
+Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)" -Method Put -ContentType 'application/json' -Body $updateBody |
+    Select-Object contractNo, status, serviceTerms, attachments
+
+Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
+    Select-Object previousStatus, currentStatus, alreadySubmitted
+Invoke-RestMethod "$baseUrl/api/contracts/$($contract.id)/submit" -Method Post |
+    Select-Object currentStatus, alreadySubmitted
+```
+
+Kết quả: tạo Customer và Contract trả `201`; lần Submit thiếu điều kiện trả `400` với `CTR_02_VALIDATION_FAILED`; sau PUT, Submit chuyển `Draft` sang `PendingApproval`; Submit lặp trả `alreadySubmitted = true`. Có thể đối chiếu cùng `contract.id` bằng câu SQL trong [báo cáo tuần 06](Week06_report/README.md).
+
+### 6. Demo tuần 07 — Unit Test và Integration Test
+
+Quay lại **cửa sổ thứ nhất**, nhấn `Ctrl+C` để dừng API; các biến môi trường của mục 2 vẫn có hiệu lực. Tạo database test riêng nếu chưa có, rồi chạy test:
+
+```powershell
+$exists = & "$pgBin\psql.exe" -X -h localhost -p 5432 -U postgres -d postgres -At -c "SELECT 1 FROM pg_database WHERE datname = 'qtkd_test';"
+if ($LASTEXITCODE -ne 0) { throw 'Không kiểm tra được database qtkd_test.' }
+if ($exists -ne '1') {
+    & "$pgBin\createdb.exe" -h localhost -p 5432 -U postgres qtkd_test
+    if ($LASTEXITCODE -ne 0) { throw 'Không tạo được database qtkd_test.' }
+}
+dotnet test QTKD.sln --logger 'trx;LogFileName=demo-tests.trx' --results-directory TestResults --verbosity quiet
+```
+
+Kết quả mong đợi của phiên bản hiện tại: **32 test đạt** (23 Unit, 9 Integration). Integration test dùng `qtkd_test` trên cổng `5432`, tự áp dụng migration và **dọn dữ liệu các bảng nghiệp vụ trong database test** giữa các test. Chỉ dùng database `qtkd_test` này cho test. Kết quả TRX mới ở `TestResults/demo-tests.trx`. Xem [báo cáo tuần 07](Week07_report/README.md).
